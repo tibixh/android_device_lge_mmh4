@@ -68,9 +68,12 @@ TARGET_COPY_OUT_VENDOR := vendor
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS := \
     boot \
+    odmdtbo \
     system \
     vendor \
     vbmeta
+
+BOARD_PACK_RADIOIMAGES += odmdtbo.img
 
 # Treble
 BOARD_VNDK_VERSION  := current

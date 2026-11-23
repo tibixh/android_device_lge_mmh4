@@ -14,6 +14,9 @@
 # limitations under the License.
 #
 
+DEVICE_PATH := $(call my-dir)
+
 ifneq ($(filter mmh4,$(TARGET_DEVICE)),)
-include $(call all-subdir-makefiles,$(LOCAL_PATH))
+include $(call all-subdir-makefiles,$(DEVICE_PATH))
+include $(DEVICE_PATH)/dtbo/dtbo.mk
 endif

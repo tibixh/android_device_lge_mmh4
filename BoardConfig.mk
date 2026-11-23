@@ -38,7 +38,7 @@ TARGET_CPU_ABI2 := armeabi
 TARGET_CPU_VARIANT := generic
 
 # Kernel
-#TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/kernel
+# TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/kernel
 TARGET_KERNEL_SOURCE := kernel/lge/mmh4
 TARGET_KERNEL_CONFIG := mmh4_defconfig
 BOARD_KERNEL_IMAGE_NAME := zImage-dtb
@@ -80,6 +80,9 @@ USE_XML_AUDIO_POLICY_CONF := 1
 
 # MediaTek
 BOARD_HAS_MTK_HARDWARE := true
+
+# RIL
+ENABLE_VENDOR_RIL_SERVICE := true
 
 # Wifi
 BOARD_WLAN_DEVICE := MediaTek

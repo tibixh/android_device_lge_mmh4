@@ -1,35 +1,3 @@
-# MTK Hardware
-vendor/bin/hw/vendor.mediatek.hardware.mms@1.5-service
-vendor/etc/init/vendor.mediatek.hardware.mms@1.5-service.rc
-vendor/lib/hw/vendor.mediatek.hardware.mms@1.5-impl.so
-vendor/lib/vendor.mediatek.hardware.mms@1.5.so
-vendor/lib/vendor.mediatek.hardware.mms@1.4.so
-vendor/lib/vendor.mediatek.hardware.mms@1.3.so
-vendor/lib/vendor.mediatek.hardware.mms@1.2.so
-vendor/lib/vendor.mediatek.hardware.mms@1.1.so
-vendor/lib/vendor.mediatek.hardware.mms@1.0.so
-vendor/bin/hw/vendor.mediatek.hardware.pq@2.2-service
-vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc
-vendor/lib/hw/vendor.mediatek.hardware.pq@2.2-impl.so
-vendor/lib/vendor.mediatek.hardware.pq@2.2.so
-vendor/lib/vendor.mediatek.hardware.pq@2.1.so
-vendor/lib/vendor.mediatek.hardware.pq@2.0.so
-
-# Connectivity
-vendor/etc/init/init_connectivity.rc
-vendor/bin/wmt_concurrency
-vendor/bin/wmt_fdb
-vendor/bin/wmt_launcher
-vendor/bin/wmt_loader
-vendor/bin/wmt_loopback
-vendor/etc/init/init.wmt_drv.rc
-vendor/etc/wifi/GLOBAL/WMT_SOC.cfg
-vendor/etc/wifi/KR_ALL/WMT_SOC.cfg
-vendor/etc/wifi/WMT_SOC.cfg
-vendor/firmware/WMT_SOC.cfg
-vendor/lib/libtc1part.so
-vendor/lib/libtc1rft.so
-
 # NFC
 vendor/firmware/libpn553_fw.so
 
@@ -66,7 +34,7 @@ vendor/lib/libprmclient.so
 vendor/lib/libvendor_rescontrol.so
 vendor/lib/libhwresource.so
 vendor/lib/hw/power.mt6765.so
-vendor/lib/hw/power.mmh4.so
+#vendor/lib/hw/power.mmh4.so
 vendor/lib/libfpspolicy.so
 vendor/lib/libpowerhal.so
 vendor/lib/libpowerhalwrap_vendor.so
@@ -163,6 +131,12 @@ vendor/lib/hw/dfps.mt6765.so
 vendor/lib/hw/vendor.mediatek.hardware.dfps@1.0-impl.so
 vendor/bin/hw/vendor.mediatek.hardware.dfps@1.0-service
 vendor/etc/init/vendor.mediatek.hardware.dfps@1.0-service.rc
+vendor/bin/hw/vendor.mediatek.hardware.pq@2.2-service
+vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc
+vendor/lib/hw/vendor.mediatek.hardware.pq@2.2-impl.so
+vendor/lib/vendor.mediatek.hardware.pq@2.2.so
+vendor/lib/vendor.mediatek.hardware.pq@2.1.so
+vendor/lib/vendor.mediatek.hardware.pq@2.0.so
 
 # Audio
 vendor/bin/audiocmdservice_atci
@@ -316,7 +290,7 @@ vendor/lib/vendor.mediatek.hardware.nvram@1.1.so
 vendor/lib/hw/vendor.mediatek.hardware.nvram@1.1-impl.so
 vendor/lib/liblgpart.so
 
-# CCCI
+# Connectivity
 vendor/lib/libstorage_otp.so
 vendor/lib/libsysenv.so
 vendor/bin/ccci_fsd
@@ -327,16 +301,25 @@ vendor/etc/init/init.cccimdinit.rc
 vendor/etc/init/init.cccirpcd.rc
 vendor/lib/libccci_tc1_srv.so
 vendor/lib/libccci_util.so
+vendor/lib/libtc1part.so
+vendor/lib/libtc1rft.so
+vendor/etc/init/init_connectivity.rc
+vendor/bin/wmt_concurrency
+vendor/bin/wmt_fdb
+vendor/bin/wmt_launcher
+vendor/bin/wmt_loader
+vendor/bin/wmt_loopback
+vendor/etc/init/init.wmt_drv.rc
 
 # RIL
+#vendor/lib/libreference-ril.so
+#vendor/lib/libril.so
+#vendor/lib/librilutils.so
+
 vendor/bin/flashlessd
 vendor/bin/frstd
 vendor/bin/gsm0710muxd
 vendor/bin/hw/mtkfusionrild
-#vendor/bin/hw/rild
-vendor/bin/hw/vendor.lge.hardware.lgatcmd@1.0-service
-vendor/bin/hw/vendor.lge.hardware.vss_ims@1.0-service
-vendor/bin/hw/vendor.mediatek.hardware.mms@1.5-service
 vendor/bin/latd
 vendor/bin/lgerfttest
 vendor/bin/meta_tst
@@ -349,14 +332,7 @@ vendor/etc/init/init.cccifsd.rc
 vendor/etc/init/init.cccimdinit.rc
 vendor/etc/init/init.cccirpcd.rc
 vendor/etc/init/muxreport.rc
-#vendor/etc/init/rild.legacy.rc
-#vendor/etc/init/rild.rc
-vendor/etc/init/vendor.lge.hardware.lgatcmd@1.0-service.rc
-vendor/etc/init/vendor.lge.hardware.vss_ims@1.0-service.rc
-vendor/etc/init/vendor.mediatek.hardware.mms@1.5-service.rc
-vendor/lib/hw/vendor.lge.hardware.lgatcmd@1.0-impl.so
-vendor/lib/hw/vendor.lge.hardware.vss_ims@1.0-impl.so
-vendor/lib/hw/vendor.mediatek.hardware.mms@1.5-impl.so
+vendor/etc/init/rild.rc
 vendor/lib/libMtkOmxGsmDec.so
 vendor/lib/libasn1c_core_vendor.so
 vendor/lib/libasn1c_mapi_vendor.so
@@ -370,21 +346,28 @@ vendor/lib/libccci_tc1_srv.so
 vendor/lib/libccci_util.so
 vendor/lib/libmtk-ril.so
 vendor/lib/libratconfig.so
-#vendor/lib/libreference-ril.so
-#vendor/lib/libril.so
 vendor/lib/libril_wrapper.so
 vendor/lib/librilfusion.so
-#vendor/lib/librilutils.so
 vendor/lib/librilutilsmtk.so
 vendor/lib/libuicc_vendor.so
 vendor/lib/libvia-ril.so
 vendor/lib/libvssims-impl-mtk.so
 vendor/lib/libvt_custom.so
-vendor/lib/vendor.lge.hardware.lgatcmd@1.0.so
+vendor/lib/libpcas.so
+vendor/lib/libpcas_vendor.so
+vendor/lib/libpatchcodeid.so
+vendor/lib/libpatchcodeid_vendor.so
 vendor/lib/vendor.lge.hardware.radio@1.0.so
 vendor/lib/vendor.lge.hardware.radio@1.1.so
 vendor/lib/vendor.lge.hardware.radio@1.2.so
+vendor/lib/vendor.lge.hardware.lgatcmd@1.0.so
+vendor/lib/hw/vendor.lge.hardware.lgatcmd@1.0-impl.so
+vendor/bin/hw/vendor.lge.hardware.lgatcmd@1.0-service
+vendor/etc/init/vendor.lge.hardware.lgatcmd@1.0-service.rc
 vendor/lib/vendor.lge.hardware.vss_ims@1.0.so
+vendor/bin/hw/vendor.lge.hardware.vss_ims@1.0-service
+vendor/lib/hw/vendor.lge.hardware.vss_ims@1.0-impl.so
+vendor/etc/init/vendor.lge.hardware.vss_ims@1.0-service.rc
 vendor/lib/vendor.mediatek.hardware.interfaces_tc1.radio_tc1@3.0.so
 vendor/lib/vendor.mediatek.hardware.interfaces_tc1.radio_tc1@3.1.so
 vendor/lib/vendor.mediatek.hardware.interfaces_tc1.radio_tc1@3.2.so
@@ -398,10 +381,9 @@ vendor/lib/vendor.mediatek.hardware.mms@1.2.so
 vendor/lib/vendor.mediatek.hardware.mms@1.3.so
 vendor/lib/vendor.mediatek.hardware.mms@1.4.so
 vendor/lib/vendor.mediatek.hardware.mms@1.5.so
-vendor/lib/libpcas.so
-vendor/lib/libpcas_vendor.so
-vendor/lib/libpatchcodeid.so
-vendor/lib/libpatchcodeid_vendor.so
+vendor/lib/hw/vendor.mediatek.hardware.mms@1.5-impl.so
+vendor/bin/hw/vendor.mediatek.hardware.mms@1.5-service
+vendor/etc/init/vendor.mediatek.hardware.mms@1.5-service.rc
 #-framework/mediatek-common.jar
 #-framework/mediatek-telephony-base.jar
 #-framework/mediatek-telephony-common.jar
@@ -467,6 +449,11 @@ vendor/lib/libicuuc_wlan.so
 vendor/lib/libwifitest.so
 vendor/lib/libapmonitor_vendor.so
 vendor/lib/vendor.mediatek.hardware.apmonitor@1.0.so
+vendor/etc/wifi/GLOBAL/WMT_SOC.cfg
+vendor/etc/wifi/KR_ALL/WMT_SOC.cfg
+vendor/etc/wifi/WMT_SOC.cfg
+vendor/firmware/WMT_SOC.cfg
+
 
 # GNSS
 vendor/bin/hw/vendor.lge.hardware.gnss@1.0-service
@@ -516,7 +503,6 @@ vendor/lib/libgeofence.so
 vendor/lib/liblgegnss-impl.so
 vendor/lib/libviagpsrpc.so
 vendor/lib/librpc.so
-vendor/lib/modules/gps_drv.ko
 vendor/lib/vendor.lge.hardware.gnss@1.0.so
 vendor/lib/vendor.mediatek.hardware.gnss@1.1.so
 vendor/lib/vendor.mediatek.hardware.lbs@1.0.so

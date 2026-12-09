@@ -15,7 +15,7 @@
 #
 
 # Inherit dalvik heap values
-$(call inherit-product, frameworks/native/build/phone-xhdpi-2048-dalvik-heap.mk)
+$(call inherit-product, frameworks/native/build/phone-xhdpi-1024-dalvik-heap.mk)
 
 # Generic Hardware Enablement Permissions
 PRODUCT_COPY_FILES += \
@@ -262,8 +262,6 @@ PRODUCT_PACKAGES += \
     android.hardware.radio@1.0 \
     android.hardware.radio@1.1 \
     android.hardware.radio@1.2 \
-    android.hardware.radio.config@1.1 \
-    android.hardware.radio.config@1.2 \
     android.hardware.radio.deprecated@1.0
 
 PRODUCT_PACKAGES += \
